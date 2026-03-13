@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_snc_spk_app_234.admin" name="x_snc_spk_app_234.admin">b9d8aca22fef761013e2ef3fafa4e364</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-13 14:04:08</sys_created_on>
+        <sys_id>f1d8aca22fef761013e2ef3fafa4e36b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>b9d8aca22fef761013e2ef3fafa4e364</sys_name>
+        <sys_package display_value="spk_app_234" source="x_snc_spk_app_234">21d8aca22fef761013e2ef3fafa4e352</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="spk_app_234">21d8aca22fef761013e2ef3fafa4e352</sys_scope>
+        <sys_update_name>sys_embedded_help_role_f1d8aca22fef761013e2ef3fafa4e36b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-13 14:04:08</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
