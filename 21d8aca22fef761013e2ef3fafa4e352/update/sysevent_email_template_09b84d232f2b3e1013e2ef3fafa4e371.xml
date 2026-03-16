@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_email_template">
+    <sysevent_email_template action="INSERT_OR_UPDATE">
+        <collection>incident</collection>
+        <email_layout/>
+        <message/>
+        <message_html><![CDATA[<p>Test template</p>]]></message_html>
+        <message_list/>
+        <message_text/>
+        <name>Test template</name>
+        <sms_alternate/>
+        <subject/>
+        <sys_class_name>sysevent_email_template</sys_class_name>
+        <sys_created_by>prabhakaran.sekar@snc</sys_created_by>
+        <sys_created_on>2026-03-16 18:57:42</sys_created_on>
+        <sys_id>09b84d232f2b3e1013e2ef3fafa4e371</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Test template</sys_name>
+        <sys_package display_value="spk_app_234" source="x_snc_spk_app_234">21d8aca22fef761013e2ef3fafa4e352</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="spk_app_234">21d8aca22fef761013e2ef3fafa4e352</sys_scope>
+        <sys_update_name>sysevent_email_template_09b84d232f2b3e1013e2ef3fafa4e371</sys_update_name>
+        <sys_updated_by>prabhakaran.sekar@snc</sys_updated_by>
+        <sys_updated_on>2026-03-16 18:57:42</sys_updated_on>
+        <sys_version>2</sys_version>
+    </sysevent_email_template>
+</record_update>
